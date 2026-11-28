@@ -1,16 +1,24 @@
-# React + Vite
+# 🏍️ Controle de Lucro - Motoboy
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicação web desenvolvida em **React + Vite** para auxiliar entregadores e motoboys no fechamento diário de corridas, calculando lucro líquido, total de gastos e lucro por quilômetro rodado em tempo real.
 
-Currently, two official plugins are available:
+## ✨ Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Fechamento Diário (Aba Hoje):** Cálculo instantâneo de gastos totais, lucro líquido e lucro por KM a partir dos ganhos, combustível, outros gastos e quilometragem.
+- **Histórico Acumulado (Aba Histórico):** Soma geral de ganhos, gastos e lucro líquido de todos os dias registrados, com opção de excluir registros individuais ou limpar o histórico.
+- **Persistência Local:** Dados salvos automaticamente no navegador via `localStorage`, sem depender de servidor externo.
+- **Interface Responsiva:** Layout escuro com contraste alto e botões grandes para uso rápido no celular ou computador.
 
-## React Compiler
+## 🛠️ Tecnologias Utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript (ES6+)
+- CSS3
+- Web Storage API (`localStorage`)
 
-## Expanding the Oxlint configuration
+## 🚀 Como rodar localmente
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. Clone o repositório:
+   ```bash
+   git clone [https://github.com/ygor-silvaaa/controle-lucro-motoboy.git](https://github.com/ygor-silvaaa/controle-lucro-motoboy.git)
